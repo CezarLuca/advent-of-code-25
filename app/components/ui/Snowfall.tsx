@@ -29,6 +29,8 @@ export default function Snowfall({ count = 50 }: { count?: number }) {
     const [snowflakes, setSnowflakes] = useState<Snowflake[]>([]);
 
     useEffect(() => {
+        // Generate random positions after hydration to match the server's empty render.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setSnowflakes(generateSnowflakes(count));
     }, [count]);
 

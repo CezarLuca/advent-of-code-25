@@ -73,6 +73,8 @@ public/
 
 ## 🚀 Running Locally
 
+Requires Node.js 20.9 or later, except Node.js 21.0.
+
 ```bash
 npm install
 npm run dev

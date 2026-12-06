@@ -58,6 +58,8 @@ export function DayProvider({ children }: { children: ReactNode }) {
         const saved = localStorage.getItem("effectSettings");
         if (saved) {
             try {
+                // Read browser-only settings after hydration.
+                // eslint-disable-next-line react-hooks/set-state-in-effect
                 setEffectSettings(JSON.parse(saved));
             } catch {
                 // Use defaults if parsing fails
